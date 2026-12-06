@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Bartosz 👋
 
-<!--
-**Lez-Bartosz/Lez-Bartosz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst in the making. I work with **domestic B2C parcel logistics** — as a Claims &
+Logistics Data Specialist at **Allegro** (Allegro Delivery) — and I'm moving into data analysis.
 
-Here are some ideas to get you started:
+- 🔭 **Currently:** verifying route data and SLA compliance, reconciling data between
+  logistics systems, hub reports and carrier systems, and running root-cause analysis
+  on recurring delivery anomalies (~65 operational cases daily, volumes up to 3,000 parcels).
+- 🌱 **Learning:** Business Analytics & Data Science at Collegium Da Vinci (2026–2029) ·
+  Google Data Analytics Professional Certificate (in progress) · SQL (T-SQL) · Excel (advanced) · Power BI
+- ⚡ **Automated my own work:** built an in-house Tampermonkey script with AI tooling that
+  removed manual spreadsheet entry — ~1 hour saved weekly and fewer manual errors.
+- 📫 **Portfolio:** case studies built on the same domain questions — what breaks in parcel
+  delivery, how delays turn into claims, and what that costs. Case study #1
+  *(Transport Delays & Claims — SQL, Excel, Tableau)* is in progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Portfolio datasets are a mix of synthetic data and publicly available sources —
+domestic B2C parcels, no employer data, no CMR / international freight documents.*
+
+**Languages:** Polish (native) · English (C1, CAE)
