@@ -7,7 +7,7 @@ logistics claims and customer service — and I'm building my way toward data an
   logistics systems, hub reports and carrier systems, and running root-cause analysis
   on recurring delivery anomalies (~65 operational cases daily, volumes up to 3,000 parcels).
 - **Learning:** Business Analytics & Data Science at Collegium Da Vinci (2026–2029) ·
-  Google Data Analytics Professional Certificate (in progress) · SQL (T-SQL) · Excel (advanced) · Power BI
+  [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/MNWDSYUZ4OI5) · SQL (T-SQL) · Excel (advanced) · Power BI
 - **Automated my own work:** built an in-house Tampermonkey script with AI tooling that
   removed manual spreadsheet entry — ~1 hour saved weekly and fewer manual errors.
 
